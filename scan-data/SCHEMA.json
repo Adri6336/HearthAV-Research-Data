@@ -1,6 +1,14 @@
 {
   "clamav_excluded": true,
   "dataset_name": "HearthAV-Research-Data (ISO Static Deep-Probing Corpus v1)",
+  "root_subdir": "scan-data",
+  "documentation": {
+    "readme": "README.md",
+    "methodology": "METHODOLOGY.md",
+    "dataset_card": "DATASET_CARD.md",
+    "feature_reference": "FEATURE_REFERENCE.md",
+    "summary_report": "reports/SUMMARY_REPORT.md"
+  },
   "defanged_safe_for_github": true,
   "ml_feature_columns": [
     "content_sha256",
