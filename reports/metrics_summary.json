@@ -1,0 +1,916 @@
+{
+  "am07_benign_base_rate": {
+    "n_benign_scanned": 269478,
+    "py_fp": 1148,
+    "py_fpr": 0.00426,
+    "py_fpr_ci95": [
+      0.004018,
+      0.004513
+    ],
+    "py_ppv_1e3": 0.17456,
+    "py_ppv_1e4": 0.020691,
+    "rs_fp": 1038,
+    "rs_fpr": 0.003852
+  },
+  "am24_py_rs_parity": {
+    "agree_rate": 0.995901,
+    "both": 5617,
+    "cohens_kappa": 0.69283,
+    "n_paired": 1203502,
+    "neither": 1192952,
+    "py_only": 1646,
+    "rs_only": 3287
+  },
+  "latency_ms": {
+    "python_hearthprobe": {
+      "max": 11559.0452,
+      "n": 1203502,
+      "over_250ms": 6918,
+      "p50": 2.5137,
+      "p95": 42.7071,
+      "p99": 171.1827,
+      "p999": 663.3209
+    },
+    "rust_hearth_probe": {
+      "max": 5381.548,
+      "n": 1515403,
+      "over_250ms": 1158,
+      "p50": 0.386,
+      "p95": 7.079,
+      "p99": 23.269,
+      "p999": 214.09
+    }
+  },
+  "per_distro": {
+    "benign/debian-13.8-netinst": {
+      "batches": 1,
+      "census": 55927,
+      "deep_probes": 7870,
+      "distro": "debian-13.8-netinst",
+      "features": 45178,
+      "full_scanned": 40811,
+      "io_errors": 0,
+      "py_detected": 209,
+      "rs_detected": 203,
+      "side": "benign"
+    },
+    "benign/linuxmint-27-cinnamon": {
+      "batches": 3,
+      "census": 267287,
+      "deep_probes": 25688,
+      "distro": "linuxmint-27-cinnamon",
+      "features": 208869,
+      "full_scanned": 172078,
+      "io_errors": 32,
+      "py_detected": 618,
+      "rs_detected": 523,
+      "side": "benign"
+    },
+    "benign/pop-os-26.04": {
+      "batches": 3,
+      "census": 148128,
+      "deep_probes": 13773,
+      "distro": "pop-os-26.04",
+      "features": 123076,
+      "full_scanned": 98364,
+      "io_errors": 36,
+      "py_detected": 354,
+      "rs_detected": 389,
+      "side": "benign"
+    },
+    "benign/ubuntu-26.04.1-desktop": {
+      "batches": 3,
+      "census": 223221,
+      "deep_probes": 21238,
+      "distro": "ubuntu-26.04.1-desktop",
+      "features": 162971,
+      "full_scanned": 132466,
+      "io_errors": 74,
+      "py_detected": 462,
+      "rs_detected": 451,
+      "side": "benign"
+    },
+    "redteam/kali-2026.4-everything": {
+      "batches": 12,
+      "census": 769533,
+      "deep_probes": 166780,
+      "distro": "kali-2026.4-everything",
+      "features": 659462,
+      "full_scanned": 529683,
+      "io_errors": 0,
+      "py_detected": 4644,
+      "rs_detected": 6202,
+      "side": "redteam"
+    },
+    "redteam/parrot-security-7.5": {
+      "batches": 5,
+      "census": 396305,
+      "deep_probes": 55289,
+      "distro": "parrot-security-7.5",
+      "features": 315847,
+      "full_scanned": 230100,
+      "io_errors": 71,
+      "py_detected": 976,
+      "rs_detected": 1136,
+      "side": "redteam"
+    }
+  },
+  "per_stratum": {
+    "benign_dev_docs": {
+      "full_scanned": 151632,
+      "py_ci95": [
+        0.002336,
+        0.002854
+      ],
+      "py_detected": 392,
+      "py_rate": 0.002585,
+      "rs_detected": 407,
+      "rs_rate": 0.00196,
+      "rs_scanned": 207649
+    },
+    "benign_os_base": {
+      "full_scanned": 290189,
+      "py_ci95": [
+        0.003908,
+        0.004379
+      ],
+      "py_detected": 1201,
+      "py_rate": 0.004139,
+      "rs_detected": 1125,
+      "rs_rate": 0.003403,
+      "rs_scanned": 330547
+    },
+    "benign_security_admin": {
+      "full_scanned": 1898,
+      "py_ci95": [
+        0.019614,
+        0.034584
+      ],
+      "py_detected": 50,
+      "py_rate": 0.026344,
+      "rs_detected": 34,
+      "rs_rate": 0.017914,
+      "rs_scanned": 1898
+    },
+    "redteam_dev_docs": {
+      "full_scanned": 231452,
+      "py_ci95": [
+        0.00343,
+        0.003927
+      ],
+      "py_detected": 850,
+      "py_rate": 0.003672,
+      "rs_detected": 826,
+      "rs_rate": 0.00249,
+      "rs_scanned": 331682
+    },
+    "redteam_dual_use_tool": {
+      "full_scanned": 42144,
+      "py_ci95": [
+        0.011329,
+        0.013463
+      ],
+      "py_detected": 521,
+      "py_rate": 0.012362,
+      "rs_detected": 470,
+      "rs_rate": 0.011152,
+      "rs_scanned": 42144
+    },
+    "redteam_offensive_payload": {
+      "full_scanned": 85778,
+      "py_ci95": [
+        0.026977,
+        0.0292
+      ],
+      "py_detected": 2408,
+      "py_rate": 0.028072,
+      "rs_detected": 2238,
+      "rs_rate": 0.026091,
+      "rs_scanned": 85778
+    },
+    "redteam_os_base": {
+      "full_scanned": 397265,
+      "py_ci95": [
+        0.004275,
+        0.004693
+      ],
+      "py_detected": 1780,
+      "py_rate": 0.004481,
+      "rs_detected": 3746,
+      "rs_rate": 0.007438,
+      "rs_scanned": 503632
+    },
+    "redteam_wordlist_data": {
+      "full_scanned": 3144,
+      "py_ci95": [
+        0.014873,
+        0.024854
+      ],
+      "py_detected": 61,
+      "py_rate": 0.019402,
+      "rs_detected": 58,
+      "rs_rate": 0.004804,
+      "rs_scanned": 12073
+    }
+  },
+  "provenance_counterfactuals": {
+    "mean_diss_verified_clean": 0.00172,
+    "mean_diss_verified_flagged": 0.90616,
+    "mean_risk_iso": 24.8421,
+    "mean_risk_tampered": 88.6925,
+    "mean_risk_unowned": 55.7878,
+    "microvm_iso": 645,
+    "microvm_tampered": 47,
+    "microvm_unowned": 40082,
+    "n_triplets": 290638
+  },
+  "slowest_files": [
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 11559.0452,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/5622.tar.bz2",
+      "size_bytes": 50226987
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 9470.5617,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/5632.tar.bz2",
+      "size_bytes": 30493326
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 5238.3309,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/32225.zip",
+      "size_bytes": 534743
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 4669.354,
+      "rel_path": "/usr/share/texlive/texmf-dist/scripts/minted/pygments-2.19.2-py3-none-any.whl",
+      "size_bytes": 1225217
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "media_font",
+      "py_elapsed_ms": 4427.8193,
+      "rel_path": "/usr/lib/dradis/ruby/3.3.0/cache/capybara-3.40.0.gem",
+      "size_bytes": 384000
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 4400.848,
+      "rel_path": "/usr/share/gocode/src/github.com/klauspost/compress/flate/testdata/fuzz/FuzzEncoding.zip",
+      "size_bytes": 1213291
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "media_font",
+      "py_elapsed_ms": 4054.9829,
+      "rel_path": "/usr/lib/dradis/ruby/3.3.0/cache/jquery-rails-4.6.1.gem",
+      "size_bytes": 523776
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "media_font",
+      "py_elapsed_ms": 3948.7531,
+      "rel_path": "/usr/lib/dradis/ruby/3.3.0/cache/rack-mini-profiler-2.3.4.gem",
+      "size_bytes": 411136
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3911.9674,
+      "rel_path": "/usr/share/ghidra/Ghidra/Debug/Debugger-rmi-trace/pypkg/dist/psutil-5.9.8.tar.gz",
+      "size_bytes": 503230
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3891.6127,
+      "rel_path": "/usr/share/ghidra/Ghidra/Debug/Debugger-rmi-trace/pypkg/dist/setuptools-80.9.0-py3-none-any.whl",
+      "size_bytes": 1201420
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3812.8653,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/21596.tgz.tar",
+      "size_bytes": 2400704
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3705.4492,
+      "rel_path": "/usr/share/python-wheels/setuptools-84.2.0-py3-none-any.whl",
+      "size_bytes": 876465
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3613.3645,
+      "rel_path": "/usr/share/dotnet/templates/6.0.8/microsoft.dotnet.web.projecttemplates.6.0.6.0.8.nupkg",
+      "size_bytes": 5493486
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "media_font",
+      "py_elapsed_ms": 3527.8773,
+      "rel_path": "/usr/lib/dradis/ruby/3.3.0/cache/ffi-1.16.3.gem",
+      "size_bytes": 999936
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3276.8621,
+      "rel_path": "/usr/share/python-wheels/pip-26.3-py3-none-any.whl",
+      "size_bytes": 1463732
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3272.076,
+      "rel_path": "/usr/lib/monodoc/sources/Mono.zip",
+      "size_bytes": 706737
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3251.5733,
+      "rel_path": "/usr/lib/monodoc/sources/netdocs.zip",
+      "size_bytes": 16723111
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3159.9705,
+      "rel_path": "/usr/share/gocode/src/github.com/klauspost/compress/zstd/testdata/fuzz/decode-corpus-encoded.zip",
+      "size_bytes": 2238358
+    },
+    {
+      "distro": "parrot-security-7.5",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3138.1993,
+      "rel_path": "/usr/share/neo4j/lib/neo4j-browser-5.0.0.jar",
+      "size_bytes": 7785246
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 3096.5077,
+      "rel_path": "/usr/share/go-1.27/lib/fips140/v1.26.0.zip",
+      "size_bytes": 676132
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2994.4392,
+      "rel_path": "/usr/share/java/tomcat11-servlet-api-11.0.29.jar",
+      "size_bytes": 407713
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2983.2145,
+      "rel_path": "/usr/share/neo4j/lib/neo4j-browser-5.12.0.jar",
+      "size_bytes": 7544368
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2917.726,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/42996.zip",
+      "size_bytes": 2221027
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2877.0376,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/23439.tar.gz",
+      "size_bytes": 3250388
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2831.0251,
+      "rel_path": "/usr/share/java/jakarta-servlet-api-6.1.0.jar",
+      "size_bytes": 403224
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2822.1721,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/32618.tgz",
+      "size_bytes": 961060
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2820.8755,
+      "rel_path": "/usr/share/ghidra/Ghidra/Features/FileFormats/lib/FileFormats-src.zip",
+      "size_bytes": 966085
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2818.2431,
+      "rel_path": "/usr/share/ghidra/Ghidra/Features/BSim/support/postgresql-15.18.tar.gz",
+      "size_bytes": 30728797
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "media_font",
+      "py_elapsed_ms": 2804.1045,
+      "rel_path": "/usr/lib/dradis/ruby/3.3.0/cache/rbs-4.2.0.gem",
+      "size_bytes": 1294336
+    },
+    {
+      "distro": "kali-2026.4-everything",
+      "file_nature": "archive_comp",
+      "py_elapsed_ms": 2800.66,
+      "rel_path": "/usr/share/exploitdb-bin-sploits/bin-sploits/42784.zip",
+      "size_bytes": 2231193
+    }
+  ],
+  "top_benign_fp_packages": [
+    [
+      "__unowned__",
+      201
+    ],
+    [
+      "linux-firmware-qualcomm-misc",
+      150
+    ],
+    [
+      "syslinux-common",
+      148
+    ],
+    [
+      "linux-firmware",
+      133
+    ],
+    [
+      "libc6-dbg",
+      50
+    ],
+    [
+      "linux-firmware-qualcomm-graphics",
+      38
+    ],
+    [
+      "wget",
+      36
+    ],
+    [
+      "pix-dbg",
+      35
+    ],
+    [
+      "manpages-dev",
+      31
+    ],
+    [
+      "perl-modules-5.40",
+      28
+    ],
+    [
+      "passwd",
+      28
+    ],
+    [
+      "cron",
+      24
+    ],
+    [
+      "login.defs",
+      22
+    ],
+    [
+      "firmware-sof-signed",
+      20
+    ],
+    [
+      "gnupg-l10n",
+      17
+    ],
+    [
+      "linux-headers-7.0.0-30",
+      17
+    ],
+    [
+      "manpages",
+      16
+    ],
+    [
+      "systemd",
+      16
+    ],
+    [
+      "linux-firmware-qualcomm-wireless",
+      16
+    ],
+    [
+      "linux-headers-7.0.0-48",
+      16
+    ],
+    [
+      "linux-headers-7.2.15-76070215",
+      16
+    ],
+    [
+      "grub-efi-amd64-signed",
+      13
+    ],
+    [
+      "grub-efi-amd64-unsigned",
+      13
+    ],
+    [
+      "linux-libc-dev",
+      13
+    ],
+    [
+      "vim-runtime",
+      13
+    ],
+    [
+      "firmware-atheros",
+      13
+    ],
+    [
+      "gnupg",
+      12
+    ],
+    [
+      "cloud-init-base",
+      12
+    ],
+    [
+      "openssh-client",
+      11
+    ],
+    [
+      "sudo",
+      11
+    ],
+    [
+      "xed-dbg",
+      11
+    ],
+    [
+      "language-pack-pt-base",
+      10
+    ],
+    [
+      "bash",
+      9
+    ],
+    [
+      "cron-daemon-common",
+      9
+    ],
+    [
+      "linux-headers-6.12.117+deb13-common",
+      9
+    ],
+    [
+      "nemo-dbg",
+      9
+    ],
+    [
+      "cinnamon-dbg",
+      9
+    ],
+    [
+      "libhttp-message-perl",
+      9
+    ],
+    [
+      "xfsprogs",
+      8
+    ],
+    [
+      "muffin-dbg",
+      8
+    ]
+  ],
+  "top_benign_fp_signals": [
+    [
+      "elf.rwx_segment_wx_violation",
+      325
+    ],
+    [
+      "ACG_STAGED_REMOTE_EXEC",
+      181
+    ],
+    [
+      "ACG_PERSIST_CLASSIC",
+      170
+    ],
+    [
+      "elf.rwx_packed_morphology",
+      165
+    ],
+    [
+      "elf.anomalous_init_array",
+      139
+    ],
+    [
+      "elf.anomalous_fini_array",
+      137
+    ],
+    [
+      "ACG_COVERT_DNS_EXFIL",
+      128
+    ],
+    [
+      "carve.embedded_elf",
+      91
+    ],
+    [
+      "ACG_FILELESS_MEMFD_EXEC",
+      85
+    ],
+    [
+      "ACG_OBFUSCATED_EXEC",
+      70
+    ],
+    [
+      "ACG_CTYPES_DIRECT_SYSCALL",
+      66
+    ],
+    [
+      "ACG_PERSIST_SYSTEMD_GEN",
+      53
+    ],
+    [
+      "ACG_PERSIST_LOADER_HIJACK",
+      50
+    ],
+    [
+      "ACG_PERSIST_SCHEDULED_LINK",
+      34
+    ],
+    [
+      "ACG_NETWORK_SHELL",
+      23
+    ],
+    [
+      "obf.shell_var_concat",
+      15
+    ],
+    [
+      "ACG_PERSIST_UDEV_RULE",
+      15
+    ],
+    [
+      "ACG_CRED_REMOTE_EXEC",
+      15
+    ],
+    [
+      "obf.escaped_payload",
+      12
+    ],
+    [
+      "ACG_CRED_EXFIL",
+      12
+    ],
+    [
+      "elf.exec_stack_rwx",
+      11
+    ],
+    [
+      "pyc.suspicious_exec_bytecode",
+      11
+    ],
+    [
+      "pyc.cred_egress_bytecode",
+      10
+    ],
+    [
+      "obf.compressed_encoded_payload",
+      9
+    ],
+    [
+      "elf.xor_rodata_iocs",
+      6
+    ],
+    [
+      "ACG_STEALTH_RANSOMWARE",
+      4
+    ],
+    [
+      "elf.suspicious_rpath",
+      4
+    ],
+    [
+      "obf.reversed_string",
+      3
+    ],
+    [
+      "obf.zero_width_chars",
+      3
+    ],
+    [
+      "elf.wiped_packer_morphology",
+      3
+    ],
+    [
+      "obf.xor_multibyte_recovered",
+      3
+    ],
+    [
+      "elf.raw_syscall_fileless",
+      2
+    ],
+    [
+      "jvm.runtime_exec_implant",
+      2
+    ],
+    [
+      "elf.raw_syscall_injection",
+      2
+    ],
+    [
+      "polyglot.ext_magic_masquerade",
+      2
+    ],
+    [
+      "obf.caesar_or_rot13",
+      1
+    ],
+    [
+      "stat.unknown_custom_cipher_rewrite",
+      1
+    ],
+    [
+      "obf.deep_nested_encoding",
+      1
+    ],
+    [
+      "obf.xor_single_byte_recovered",
+      1
+    ],
+    [
+      "elf.go_implant_capabilities",
+      1
+    ]
+  ],
+  "top_redteam_payload_signals": [
+    [
+      "ACG_STAGED_REMOTE_EXEC",
+      1191
+    ],
+    [
+      "ACG_OBFUSCATED_EXEC",
+      789
+    ],
+    [
+      "ACG_NETWORK_SHELL",
+      461
+    ],
+    [
+      "obf.xor_multibyte_recovered",
+      221
+    ],
+    [
+      "obf.escaped_payload",
+      180
+    ],
+    [
+      "ACG_PERSIST_LOADER_HIJACK",
+      59
+    ],
+    [
+      "obf.shell_var_concat",
+      57
+    ],
+    [
+      "ACG_PERSIST_CLASSIC",
+      52
+    ],
+    [
+      "elf.rwx_segment_wx_violation",
+      40
+    ],
+    [
+      "ACG_CRED_EXFIL",
+      36
+    ],
+    [
+      "archive.path_traversal",
+      35
+    ],
+    [
+      "obf.utf16_encoded_command",
+      23
+    ],
+    [
+      "ACG_COVERT_DNS_EXFIL",
+      22
+    ],
+    [
+      "ACG_CTYPES_DIRECT_SYSCALL",
+      19
+    ],
+    [
+      "obf.compressed_encoded_payload",
+      11
+    ],
+    [
+      "ACG_CRED_REMOTE_EXEC",
+      10
+    ],
+    [
+      "jvm.runtime_exec_implant",
+      9
+    ],
+    [
+      "ACG_PERSIST_SCHEDULED_LINK",
+      9
+    ],
+    [
+      "ACG_LD_PRELOAD_ROOTKIT",
+      8
+    ],
+    [
+      "ACG_FILELESS_MEMFD_EXEC",
+      8
+    ],
+    [
+      "obf.encoded_elf_payload",
+      6
+    ],
+    [
+      "polyglot.ext_magic_masquerade",
+      6
+    ],
+    [
+      "obf.xor_single_byte_recovered",
+      5
+    ],
+    [
+      "obf.reversed_string",
+      4
+    ],
+    [
+      "elf.raw_syscall_net_shell",
+      4
+    ],
+    [
+      "elf.rc4_sbox_starved_unknown",
+      4
+    ],
+    [
+      "elf.anomalous_init_array",
+      4
+    ],
+    [
+      "ACG_PERSIST_TRANSIENT_LOTL",
+      3
+    ],
+    [
+      "elf.exec_stack_rwx",
+      3
+    ],
+    [
+      "elf.upx_packed",
+      3
+    ],
+    [
+      "obf.zero_width_chars",
+      3
+    ],
+    [
+      "ACG_AI_AGENT_HIJACK",
+      2
+    ],
+    [
+      "ACG_STEALTH_RANSOMWARE",
+      2
+    ],
+    [
+      "ACG_PERSIST_UDEV_RULE",
+      1
+    ],
+    [
+      "elf.anomalous_pt_interp",
+      1
+    ],
+    [
+      "polyglot.gif_embedded_script",
+      1
+    ]
+  ],
+  "totals": {
+    "census_rows": 1860401,
+    "cross_distro_shared_blobs": 261554,
+    "deep_probe_rows": 290638,
+    "feature_rows": 1515403,
+    "unique_global_sha256": 1065702
+  }
+}

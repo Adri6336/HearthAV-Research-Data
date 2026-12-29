@@ -1,0 +1,719 @@
+{
+  "batches": [
+    {
+      "batch": "pool_all",
+      "deb_errors_count": 0,
+      "distro": "debian-13.8-netinst",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "debian-13.8.0-amd64-netinst.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 0,
+      "wall_s": 504.29
+    },
+    {
+      "batch": "pool_all",
+      "deb_errors_count": 0,
+      "distro": "linuxmint-27-cinnamon",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "casper/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "linuxmint-27-cinnamon-64bit.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 0,
+      "wall_s": 169.17
+    },
+    {
+      "batch": "squashfs_0_of_2",
+      "deb_errors_count": 0,
+      "distro": "linuxmint-27-cinnamon",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "casper/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "linuxmint-27-cinnamon-64bit.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 17,
+      "wall_s": 660.16
+    },
+    {
+      "batch": "squashfs_1_of_2",
+      "deb_errors_count": 0,
+      "distro": "linuxmint-27-cinnamon",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "casper/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "linuxmint-27-cinnamon-64bit.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 15,
+      "wall_s": 692.7
+    },
+    {
+      "batch": "pool_all",
+      "deb_errors_count": 0,
+      "distro": "pop-os-26.04",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "casper/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "pop-os_26.04_amd64_generic_9.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 0,
+      "wall_s": 21.8
+    },
+    {
+      "batch": "squashfs_0_of_2",
+      "deb_errors_count": 0,
+      "distro": "pop-os-26.04",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "casper/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "pop-os_26.04_amd64_generic_9.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 18,
+      "wall_s": 577.96
+    },
+    {
+      "batch": "squashfs_1_of_2",
+      "deb_errors_count": 0,
+      "distro": "pop-os-26.04",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "casper/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "pop-os_26.04_amd64_generic_9.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 18,
+      "wall_s": 587.66
+    },
+    {
+      "batch": "pool_all",
+      "deb_errors_count": 0,
+      "distro": "ubuntu-26.04.1-desktop",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "layered_overlay",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,lowerdir=/mnt/newroot/squash_layers/2_live:/mnt/newroot/squash_layers/1_standard:/mnt/newroot/squash_layers/0_minimal,redirect_dir=on,nouserxattr"
+        },
+        "mounted_layers": "casper/minimal.squashfs,casper/minimal.standard.squashfs,casper/minimal.standard.live.squashfs",
+        "rootfs_mode": "layered_overlay"
+      },
+      "iso_name": "ubuntu-26.04.1-desktop-amd64.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 0,
+      "wall_s": 454.11
+    },
+    {
+      "batch": "squashfs_0_of_2",
+      "deb_errors_count": 0,
+      "distro": "ubuntu-26.04.1-desktop",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "layered_overlay",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,lowerdir=/mnt/newroot/squash_layers/2_live:/mnt/newroot/squash_layers/1_standard:/mnt/newroot/squash_layers/0_minimal,redirect_dir=on,nouserxattr"
+        },
+        "mounted_layers": "casper/minimal.squashfs,casper/minimal.standard.squashfs,casper/minimal.standard.live.squashfs",
+        "rootfs_mode": "layered_overlay"
+      },
+      "iso_name": "ubuntu-26.04.1-desktop-amd64.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 41,
+      "wall_s": 453.79
+    },
+    {
+      "batch": "squashfs_1_of_2",
+      "deb_errors_count": 0,
+      "distro": "ubuntu-26.04.1-desktop",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "layered_overlay",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,lowerdir=/mnt/newroot/squash_layers/2_live:/mnt/newroot/squash_layers/1_standard:/mnt/newroot/squash_layers/0_minimal,redirect_dir=on,nouserxattr"
+        },
+        "mounted_layers": "casper/minimal.squashfs,casper/minimal.standard.squashfs,casper/minimal.standard.live.squashfs",
+        "rootfs_mode": "layered_overlay"
+      },
+      "iso_name": "ubuntu-26.04.1-desktop-amd64.iso",
+      "landlock_abi": 4,
+      "side": "benign",
+      "total_io_errors": 33,
+      "wall_s": 450.24
+    },
+    {
+      "batch": "deb_0000_0505",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 349.55
+    },
+    {
+      "batch": "deb_0505_1010",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 1889.57
+    },
+    {
+      "batch": "deb_1010_1515",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 1559.88
+    },
+    {
+      "batch": "deb_1515_2020",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 812.48
+    },
+    {
+      "batch": "deb_2020_2525",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 1306.54
+    },
+    {
+      "batch": "deb_2525_3030",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 92.66
+    },
+    {
+      "batch": "deb_3030_3535",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 1484.57
+    },
+    {
+      "batch": "deb_3535_4040",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 1109.21
+    },
+    {
+      "batch": "deb_4040_4545",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 475.66
+    },
+    {
+      "batch": "deb_4545_5050",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 549.1
+    },
+    {
+      "batch": "deb_5050_5555",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 1462.29
+    },
+    {
+      "batch": "deb_5555_6060",
+      "deb_errors_count": 0,
+      "distro": "kali-2026.4-everything",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "deb_pool_only",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": ""
+        },
+        "mounted_layers": "",
+        "rootfs_mode": "deb_pool_only"
+      },
+      "iso_name": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 1435.4
+    },
+    {
+      "batch": "pool_all",
+      "deb_errors_count": 0,
+      "distro": "parrot-security-7.5",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "live/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "Parrot-security-7.5_amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 0,
+      "wall_s": 64.49
+    },
+    {
+      "batch": "squashfs_0_of_4",
+      "deb_errors_count": 0,
+      "distro": "parrot-security-7.5",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "live/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "Parrot-security-7.5_amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 17,
+      "wall_s": 575.86
+    },
+    {
+      "batch": "squashfs_1_of_4",
+      "deb_errors_count": 0,
+      "distro": "parrot-security-7.5",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "live/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "Parrot-security-7.5_amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 21,
+      "wall_s": 585.54
+    },
+    {
+      "batch": "squashfs_2_of_4",
+      "deb_errors_count": 0,
+      "distro": "parrot-security-7.5",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "live/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "Parrot-security-7.5_amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 17,
+      "wall_s": 602.37
+    },
+    {
+      "batch": "squashfs_3_of_4",
+      "deb_errors_count": 0,
+      "distro": "parrot-security-7.5",
+      "guest_kernel": "6.8.0-163-generic",
+      "iso_mode": "single_squashfs",
+      "iso_mount_meta": {
+        "iso_dev_attached": true,
+        "iso_fstype": "iso9660",
+        "iso_mounted": true,
+        "mount_errors": "",
+        "mount_opts": {
+          "iso": "ro,nosuid,nodev,noexec,relatime,nojoliet,check=s,map=n,blocksize=2048,iocharset=utf8",
+          "out": "rw,nosuid,nodev,noexec,relatime",
+          "scratch": "rw,nosuid,nodev,noexec,relatime",
+          "target_rootfs": "ro,nosuid,nodev,noexec,relatime,errors=continue,threads=single"
+        },
+        "mounted_layers": "live/filesystem.squashfs",
+        "rootfs_mode": "single_squashfs"
+      },
+      "iso_name": "Parrot-security-7.5_amd64.iso",
+      "landlock_abi": 4,
+      "side": "redteam",
+      "total_io_errors": 16,
+      "wall_s": 604.41
+    }
+  ],
+  "clamav_excluded": true,
+  "generated_utc": "2026-12-29T09:34:31Z",
+  "hearthav_git_head": "4128dcd02e970e4bf35655395ef1f08a0d5b3b58",
+  "iso_sha256": {
+    "Parrot-security-7.5_amd64.iso": "37336807e077fa709fb4d8db75ada9dce0316b64e0badb046d21e0e99c369f97",
+    "debian-13.8.0-amd64-netinst.iso": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+    "kali-linux-2026.4-installer-everything-amd64.iso": "456814f1425500932c934c8d2476cecdff85b73803461b1b6bee50fa0fe8dd42",
+    "linuxmint-27-cinnamon-64bit.iso": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec",
+    "pop-os_26.04_amd64_generic_9.iso": "6be1bc1aec9a623d3c2ef766ef6a985eca24915b2f62f3cf4aff5c1032450e11",
+    "ubuntu-26.04.1-desktop-amd64.iso": "601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f"
+  },
+  "kvm_image": "hearthav-iso-probe-kvm:v1",
+  "rust_probe_available": true
+}
