@@ -1,0 +1,46 @@
+{
+  "built_utc": "2026-12-29T14:34:36Z",
+  "campaign_elapsed_wall_s": 3630.07,
+  "clamav_excluded": true,
+  "dataset": "ambient-data",
+  "defanged": true,
+  "duration_s_per_os": 3600,
+  "iso_provenance": {
+    "debian-13.8-netinst": {
+      "iso_rel": "research/corpus/benign/debian-13.8.0-amd64-netinst.iso",
+      "sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+      "size_bytes": 794820608
+    },
+    "linuxmint-27-cinnamon": {
+      "iso_rel": "research/corpus/benign/linuxmint-27-cinnamon-64bit.iso",
+      "sha256": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec",
+      "size_bytes": 3322363904
+    },
+    "pop-os-26.04": {
+      "iso_rel": "research/corpus/benign/pop-os_26.04_amd64_generic_9.iso",
+      "sha256": "6be1bc1aec9a623d3c2ef766ef6a985eca24915b2f62f3cf4aff5c1032450e11",
+      "size_bytes": 3087007744
+    },
+    "ubuntu-26.04.1-desktop": {
+      "iso_rel": "research/corpus/benign/ubuntu-26.04.1-desktop-amd64.iso",
+      "sha256": "601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f",
+      "size_bytes": 6482409472
+    }
+  },
+  "totals": {
+    "calm_skip_ratio": 0.643262,
+    "calm_skips": 180929,
+    "immune_16ch_rows": 281268,
+    "inotify_events_total": 36307,
+    "m1_alerts": 0,
+    "m2_alerts": 0,
+    "mem_findings": 0,
+    "process_lifecycle_rows": 41059,
+    "provenance_edge_rows": 63385,
+    "syscall_window_rows": 9564,
+    "time_series_rows": 14427,
+    "trace_dropped_total": 0,
+    "trace_events_captured": 3067623
+  },
+  "version": "v1"
+}

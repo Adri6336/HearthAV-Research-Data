@@ -1,0 +1,187 @@
+{
+  "clamav_excluded": true,
+  "defanged": true,
+  "distros": [
+    "debian-13.8-netinst",
+    "linuxmint-27-cinnamon",
+    "pop-os-26.04",
+    "ubuntu-26.04.1-desktop"
+  ],
+  "generated_utc": "2026-12-29T14:34:36Z",
+  "immune_feature_names": [
+    "download",
+    "volatile",
+    "deleted",
+    "executable_maps",
+    "writable_code",
+    "private_code",
+    "mapped_temp",
+    "read_delta",
+    "write_delta",
+    "sockets",
+    "threads",
+    "new_code",
+    "rename_unlink_rate",
+    "write_entropy_shift",
+    "persist_surface_touch",
+    "cred_or_decoy_touch"
+  ],
+  "schema_version": "ambient-data-v1",
+  "streams": {
+    "immune_16ch": {
+      "debian-13.8-netinst": [
+        {
+          "bytes": 350157,
+          "file": "immune_16ch_samples_part000.csv.gz",
+          "rows": 70317
+        }
+      ],
+      "linuxmint-27-cinnamon": [
+        {
+          "bytes": 371868,
+          "file": "immune_16ch_samples_part000.csv.gz",
+          "rows": 70317
+        }
+      ],
+      "pop-os-26.04": [
+        {
+          "bytes": 365413,
+          "file": "immune_16ch_samples_part000.csv.gz",
+          "rows": 70317
+        }
+      ],
+      "ubuntu-26.04.1-desktop": [
+        {
+          "bytes": 371987,
+          "file": "immune_16ch_samples_part000.csv.gz",
+          "rows": 70317
+        }
+      ]
+    },
+    "process_lifecycle": {
+      "debian-13.8-netinst": [
+        {
+          "bytes": 76109,
+          "file": "process_lifecycle_part000.jsonl.gz",
+          "rows": 9083
+        }
+      ],
+      "linuxmint-27-cinnamon": [
+        {
+          "bytes": 87021,
+          "file": "process_lifecycle_part000.jsonl.gz",
+          "rows": 10113
+        }
+      ],
+      "pop-os-26.04": [
+        {
+          "bytes": 100906,
+          "file": "process_lifecycle_part000.jsonl.gz",
+          "rows": 11708
+        }
+      ],
+      "ubuntu-26.04.1-desktop": [
+        {
+          "bytes": 87199,
+          "file": "process_lifecycle_part000.jsonl.gz",
+          "rows": 10142
+        }
+      ]
+    },
+    "provenance_edges": {
+      "debian-13.8-netinst": [
+        {
+          "bytes": 76155,
+          "file": "provenance_edges_part000.jsonl.gz",
+          "rows": 14905
+        }
+      ],
+      "linuxmint-27-cinnamon": [
+        {
+          "bytes": 82440,
+          "file": "provenance_edges_part000.jsonl.gz",
+          "rows": 15797
+        }
+      ],
+      "pop-os-26.04": [
+        {
+          "bytes": 89644,
+          "file": "provenance_edges_part000.jsonl.gz",
+          "rows": 16849
+        }
+      ],
+      "ubuntu-26.04.1-desktop": [
+        {
+          "bytes": 82443,
+          "file": "provenance_edges_part000.jsonl.gz",
+          "rows": 15834
+        }
+      ]
+    },
+    "syscall_windows": {
+      "debian-13.8-netinst": [
+        {
+          "bytes": 20761,
+          "file": "syscall_windows_part000.csv.gz",
+          "rows": 1991
+        }
+      ],
+      "linuxmint-27-cinnamon": [
+        {
+          "bytes": 24490,
+          "file": "syscall_windows_part000.csv.gz",
+          "rows": 2482
+        }
+      ],
+      "pop-os-26.04": [
+        {
+          "bytes": 25945,
+          "file": "syscall_windows_part000.csv.gz",
+          "rows": 2582
+        }
+      ],
+      "ubuntu-26.04.1-desktop": [
+        {
+          "bytes": 24459,
+          "file": "syscall_windows_part000.csv.gz",
+          "rows": 2509
+        }
+      ]
+    },
+    "time_series": {
+      "debian-13.8-netinst": [
+        {
+          "bytes": 78003,
+          "file": "time_series_1hz_part000.csv.gz",
+          "rows": 3607
+        }
+      ],
+      "linuxmint-27-cinnamon": [
+        {
+          "bytes": 81260,
+          "file": "time_series_1hz_part000.csv.gz",
+          "rows": 3607
+        }
+      ],
+      "pop-os-26.04": [
+        {
+          "bytes": 80987,
+          "file": "time_series_1hz_part000.csv.gz",
+          "rows": 3607
+        }
+      ],
+      "ubuntu-26.04.1-desktop": [
+        {
+          "bytes": 76090,
+          "file": "time_series_1hz_part000.csv.gz",
+          "rows": 3606
+        }
+      ]
+    }
+  },
+  "temporal_split_policy": {
+    "test": "3000-3600s (50-60m)",
+    "train": "0-2400s (0-40m)",
+    "val": "2400-3000s (40-50m)"
+  }
+}
